@@ -3,7 +3,7 @@
 
 package:
   name: r-jmbayes2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 35544aa0c804bd3c62e635c68921630efa26754ce030ca008bead93260430998
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
